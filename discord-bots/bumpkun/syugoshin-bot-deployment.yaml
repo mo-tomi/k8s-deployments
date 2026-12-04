@@ -11,6 +11,8 @@ spec:
       app: syugoshin
   template:
     metadata:
+      annotations:
+        kubectl.kubernetes.io/restartedAt: "2026-12-04T19:20:00Z"
       labels:
         app: syugoshin
     spec:
