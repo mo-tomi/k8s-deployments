@@ -28,7 +28,7 @@ spec:
                       - oracle
       containers:
         - name: bumpkun
-          image: ghcr.io/mo-tomi/bumpkun.v2@sha256:c5aff445165294e29ab150165d0bbe287de0238d2433bc4517ed6d1e9aab5b36
+          image: ghcr.io/mo-tomi/bumpkun.v2@sha256:3c535c8133bf2baf52cf9d6cb86821a2a48a8727b07f466bb4747c5c4c936b98
           imagePullPolicy: Always
           envFrom:
             - secretRef:
